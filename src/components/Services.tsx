@@ -5,7 +5,7 @@ const services = [
   {
     icon: ShoppingCart,
     title: "eCommerce Implementation",
-    description: "SAP Commerce Cloud (Hybris) deployment and configuration across multiple markets. From B2B platforms to complete order-to-cash automation.",
+    description: "Led a B2B SAP Commerce Cloud rollout across 11 European countries, coordinating requirements, integrations and deployments for more than 40 manufacturing plants.",
   },
   {
     icon: Database,
@@ -15,7 +15,7 @@ const services = [
   {
     icon: Workflow,
     title: "Business Process Automation",
-    description: "Automate manual workflows using AI, machine learning, and intelligent integration. Future-proof your business by automating 46% of your manual workload and driving reliable B2B revenue.",
+    description: "At Sibelco, I helped automate 46% of email-based purchase orders by connecting Salesforce, SAP S/4HANA and Azure services.",
   },
   {
     icon: LineChart,
@@ -40,11 +40,10 @@ export const Services = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl sm:text-5xl font-bold mb-4 text-foreground">
-            Specialized Services
+            Services and project results
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Comprehensive business analysis and technical implementation services 
-            tailored for enterprise-scale projects
+            Business analysis for ERP, CRM and commerce projects
           </p>
         </div>
         
