@@ -4,11 +4,11 @@ import { Briefcase, GraduationCap } from "lucide-react";
 const roles = [
   {
     title: "Project Manager, Business Process Optimization",
-    company: "Aerospace technology company",
+    company: "Destinus",
     period: "May 2026 – Present",
     location: "Netherlands (remote)",
     highlights: [
-      "Coordinate engineering and procurement teams across Spain, the Netherlands and Switzerland on a Jira-to-Dynamics 365 Finance & Operations procurement tracker.",
+      "Coordinate engineering and procurement teams across Spain, the Netherlands and Switzerland on a procurement tracker connecting Jira with Microsoft Dynamics 365 Finance & Operations.",
       "Lead user acceptance testing, defect triage and adoption reporting for the tracker after go-live.",
     ],
   },
