@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Mail } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import heroImage from "@/assets/hero-image.jpg";
 
 export const Hero = () => {
@@ -25,14 +25,14 @@ export const Hero = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-3xl">
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 text-foreground">
-           Transform Your Business with{" "}
+            Freelance Business Analyst for{" "}
             <span className="bg-gradient-primary bg-clip-text text-transparent">
-              Expert Analysis
+              SAP, Salesforce and B2B Commerce
             </span>
           </h1>
           
           <p className="text-xl sm:text-2xl text-muted-foreground mb-8 leading-relaxed">
-           I stop the financial loss caused by fragmented business systems. For 4+ years, I have built seamless integrations between enterprise Sales, E-commerce, and Operations, instantly automating order processing and reducing manual workload.
+            I help teams connect sales, order management and operations, from requirements and process design through testing and rollout.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
@@ -41,18 +41,12 @@ export const Hero = () => {
               className="text-lg group shadow-medium hover:shadow-subtle transition-all"
               onClick={handleContact}
             >
-              Get Started
+              Discuss your project
               <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
             </Button>
             
-            <Button 
-              size="lg" 
-              variant="outline" 
-              className="text-lg border-2"
-              onClick={handleContact}
-            >
-              <Mail className="mr-2 h-5 w-5" />
-              Contact Me
+            <Button size="lg" variant="outline" className="text-lg border-2" asChild>
+              <a href="#services">See project results</a>
             </Button>
           </div>
           
@@ -63,11 +57,11 @@ export const Hero = () => {
             </div>
             <div>
               <div className="text-4xl font-bold text-primary mb-2">11</div>
-              <div className="text-sm text-muted-foreground">Countries Served</div>
+              <div className="text-sm text-muted-foreground">countries in a B2B commerce rollout</div>
             </div>
             <div>
-              <div className="text-4xl font-bold text-primary mb-2">€800K</div>
-              <div className="text-sm text-muted-foreground">Projects Managed</div>
+              <div className="text-4xl font-bold text-primary mb-2">46%</div>
+              <div className="text-sm text-muted-foreground">of email-based orders automated</div>
             </div>
           </div>
         </div>
