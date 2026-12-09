@@ -11,8 +11,7 @@ export const Contact = () => {
             Let's Work Together
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Available for year-long contracts. Let's discuss how I can help transform 
-            your business operations and drive digital initiatives.
+            I’m interested in freelance and day-rate projects in Spain, Belgium, Germany, Switzerland and the Netherlands.
           </p>
         </div>
         
@@ -84,8 +83,7 @@ export const Contact = () => {
                   Ready to Start?
                 </h3>
                 <p className="text-muted-foreground mb-6 leading-relaxed">
-                  I'm available for year-long contracts to help your organization achieve 
-                  its digital transformation goals. Let's discuss your project requirements.
+                  Send me a short note with the project scope, location and target start date.
                 </p>
                 <div className="space-y-3">
                   <Button 
