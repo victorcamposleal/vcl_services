@@ -27,12 +27,12 @@ export const Hero = () => {
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 text-foreground">
             Freelance Business Analyst for{" "}
             <span className="bg-gradient-primary bg-clip-text text-transparent">
-              SAP, Salesforce and B2B Commerce
+              ERP, CRM and B2B Commerce
             </span>
           </h1>
           
           <p className="text-xl sm:text-2xl text-muted-foreground mb-8 leading-relaxed">
-            I help teams connect sales, order management and operations, from requirements and process design through testing and rollout.
+            I help teams improve procurement, sales and order management. I’ve worked with Microsoft Dynamics 365 Finance & Operations, SAP S/4HANA and Salesforce, from requirements and process design through testing and rollout.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4">
