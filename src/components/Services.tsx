@@ -29,8 +29,8 @@ const services = [
   },
   {
     icon: Code,
-    title: "Technical Solutions Development",
-    description: "Full-stack development capabilities with Java, JavaScript, React, and Node.js. Bridge business requirements with technical implementation.",
+    title: "ERP Business Analysis and UAT",
+    description: "At Destinus, I took ownership of a procurement tracker connecting Jira with Microsoft Dynamics 365 Finance & Operations after go-live. I coordinate engineering and procurement teams and lead user acceptance testing, defect triage and adoption reporting. I bring the same approach to requirements, process design and testing on other ERP platforms.",
   },
 ];
 
